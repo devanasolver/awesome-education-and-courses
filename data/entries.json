@@ -326,5 +326,13 @@
     "license": "MIT",
     "verified": "2026-10-18",
     "last_commit": "2026-10-17"
+  },
+  {
+    "repo": "carrabre/japanese-tea-kanji-anki",
+    "category": "flashcards",
+    "description": "91-card Japanese tea packaging kanji Anki deck (.apkg) with CSV/TSV/JSON exports and Python generator; completely free with no paid plans or API keys (by the author).",
+    "license": "MIT",
+    "verified": "2026-12-18",
+    "last_commit": "2026-12-17"
   }
 ]

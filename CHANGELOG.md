@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Add `carrabre/japanese-tea-kanji-anki` under Flashcards & spaced repetition.
 
 ## 2026-10-18
 
